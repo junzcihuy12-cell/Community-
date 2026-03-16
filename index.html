@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BIJIX GANKS - Official Community</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background-color: #0d0d12;
+            color: #ffffff;
+            font-family: 'Roboto', sans-serif;
+            overflow-x: hidden;
+        }
+        h1, h2, h3 {
+            font-family: 'Oswald', sans-serif;
+            text-transform: uppercase;
+        }
+        /* Neon Effects */
+        .neon-red {
+            color: #fff;
+            text-shadow: 0 0 5px #ff003c, 0 0 10px #ff003c, 0 0 20px #ff003c;
+        }
+        .neon-blue {
+            color: #fff;
+            text-shadow: 0 0 5px #00e5ff, 0 0 10px #00e5ff, 0 0 20px #00e5ff;
+        }
+        /* Navbar */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: rgba(13, 13, 18, 0.9);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid #ff003c;
+        }
+        .logo {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+            text-transform: uppercase;
+        }
+        nav ul li a:hover {
+            color: #00e5ff;
+        }
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(to bottom, rgba(13,13,18,0.3), #0d0d12), url('https://images.unsplash.com/photo-1555448248-2571daf6344b?q=80&w=1000&auto=format&fit=crop') center/cover;
+            padding: 0 20px;
+        }
+        .hero h1 {
+            font-size: 5rem;
+            margin-bottom: 10px;
+            letter-spacing: 5px;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin-bottom: 30px;
+            color: #ccc;
+        }
+        .btn {
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+            background-color: transparent;
+            border: 2px solid #ff003c;
+            cursor: pointer;
+            transition: 0.3s;
+            text-transform: uppercase;
+            font-family: 'Oswald', sans-serif;
+            box-shadow: 0 0 10px #ff003c inset;
+        }
+        .btn:hover {
+            background-color: #ff003c;
+            box-shadow: 0 0 20px #ff003c;
+        }
+        /* Section Styles */
+        .section {
+            padding: 80px 50px;
+            text-align: center;
+        }
+        .section h2 {
+            font-size: 3rem;
+            margin-bottom: 40px;
+        }
+        /* Music Cards */
+        .music-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+        .music-card {
+            background-color: #1a1a24;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            border: 1px solid #333;
+            transition: 0.3s;
+        }
+        .music-card:hover {
+            border-color: #00e5ff;
+            box-shadow: 0 0 15px #00e5ff;
+            transform: translateY(-10px);
+        }
+        .music-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #ff003c;
+        }
+        .music-card p {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+        }
+        .play-btn {
+            background-color: #ff003c;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+            width: 100%;
+        }
+        .play-btn:hover {
+            background-color: #cc0030;
+        }
+        /* Footer */
+        footer {
+            background-color: #050508;
+            padding: 20px;
+            text-align: center;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo neon-red">BIJIX GANKS</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#music">Music</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1 class="neon-blue">BIJIX GANKS</h1>
+        <h1 class="neon-red" style="font-size: 3rem;">THE TAKEOVER</h1>
+        <p>Solidaritas Tanpa Luntur. Dari aspal jalanan, kami bangkit. Kami bukan sekadar komunitas, kami adalah keluarga. Gak ada yang bisa halangi kita.</p>
+        <a href="#music"><button class="btn">Dengerin Anthem Kita</button></a>
+    </section>
+
+    <section id="about" class="section">
+        <h2 class="neon-red">TENTANG KAMI</h2>
+        <p style="max-width: 800px; margin: 0 auto; line-height: 1.8; color: #ccc; font-size: 1.1rem;">
+            BIJIX GANKS lahir dari kerasnya jalanan dengan semangat <strong>Urban Street Style</strong>. 
+            Kami bergerak dalam satu komando. Mesin panas, roda gigi berputar, dan loyalitas adalah harga mati. 
+            Kami di sini bukan buat main-main, setiap sudut kota adalah teritori yang kami jaga.
+        </p>
+    </section>
+
+    <section id="music" class="section" style="background-color: #0a0a0f;">
+        <h2 class="neon-blue">OFFICIAL ANTHEM</h2>
+        <div class="music-container">
+            <div class="music-card">
+                <h3>Roda Gigi Berputar</h3>
+                <p>Genre: Drill Hip-Hop<br>Vibe: Solid & Gelap</p>
+                <button class="play-btn" onclick="alert('Lagu ini bisa lo dengerin di chat AI kita bro!')">PLAY TRACK</button>
+            </div>
+            <div class="music-card">
+                <h3>Bijix Uprising</h3>
+                <p>Genre: Drift Phonk<br>Vibe: Agresif & Cepat (Sirine)</p>
+                <button class="play-btn" onclick="alert('Lagu ini bisa lo dengerin di chat AI kita bro!')">PLAY TRACK</button>
+            </div>
+            <div class="music-card">
+                <h3>Bijix Overdrive</h3>
+                <p>Genre: Fast-paced Drill<br>Vibe: Rap Battle (1 Menit)</p>
+                <button class="play-btn" onclick="alert('Lagu ini bisa lo dengerin di chat AI kita bro!')">PLAY TRACK</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 BIJIX GANKS COMMUNITY. All Rights Reserved.</p>
+    </footer>
+
+</body>
+  </html>
